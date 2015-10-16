@@ -1,13 +1,17 @@
-      Adeel Ahmad
+       Adeel Ahmad
      
-      Roll No:45
+       Roll No:45
       
-     Assignment No:3
+       Assignment No:3
 
 
-      **### Relational Database**:
-      A relational database is a collection of data items organize as a set of formally described tables,from data which can be accessed.
-      #__**Advantages**__:
+        Relational Database:
+     
+ A relational database is a collection of data items organize as a set of formally described tables,from data 
+
+which can be accessed.
+      
+       Advantages:
 
 1:Data is only store at once
 
