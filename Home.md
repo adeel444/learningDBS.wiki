@@ -22,7 +22,11 @@ which can be accessed.
 4:Avoid data duplication
 
 5:Easier to change data
-     **### Disadvantages:**
+  
+   
+
+    Disadvantages:
+
 1:Performance
 
 2:Physical storage consumption
@@ -34,12 +38,12 @@ which can be accessed.
 
 5:Hardware
    
- **###  Non SQL database:**
+     Non SQL database:
 
 A Non SQL database is a database that does not incorporate the table,key model that relational database management 
 system promotes..
     
- **### Advantages:**
+     Advantages:
 
 
 1:Elastic Scaling
@@ -52,7 +56,7 @@ system promotes..
 
 5:High Performance
    
-**###   Disadvantages:**
+    Disadvantages:
 
 1:Lack of supporting tools
 
@@ -64,4 +68,4 @@ system promotes..
 
 5:Compromised Consistency
         
-      _**###  SQL vs NON-SQL**_
+        SQL vs NON-SQ
