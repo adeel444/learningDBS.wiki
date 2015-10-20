@@ -5,7 +5,7 @@
        Assignment No:3
 
 
-        Relational Database:
+      Relational Database:
      
  A relational database is a collection of data items organize as a set of formally described tables,from data 
 
@@ -68,4 +68,16 @@ system promotes..
 
 5:Compromised Consistency
         
-        SQL vs NON-SQ
+        SQL vs NON-SQL
+
+1:SQL database is called as relational database.
+
+ and NON SQL database is called as a non relational database.
+
+ 2:SQL performance is very slow and Non SQL performance is very high.
+
+3:SQL reliability is slow and NON SQL reliability is high.
+
+4:Data processing of SQL is slow and NON SQL processing,s is high.
+
+5:SQL database is based on tables and NON SQL database is based on documents.
